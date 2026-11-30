@@ -113,7 +113,7 @@ section{padding:90px 0 10px}
 .proj.placeholder:hover{transform:none}
 .proj.placeholder h3,.proj.placeholder .proj-link{color:var(--muted)}
 .proj.wide{grid-column:1/-1}
-#proj-powerbi{margin-bottom:22px}
+#proj-powerbi,#proj-retail{margin-bottom:22px}
 .proj ul{margin-top:8px;padding-left:18px;display:grid;gap:4px}
 .proj .docs{order:1}
 .proj .doc-grid{grid-template-columns:repeat(3,1fr)}
@@ -281,7 +281,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="skill"><h3 data-i18n="sk2">E-Commerce & Operations</h3><div class="tags">
       <span class="tag">Sales Data Processing</span><span class="tag">Order Administration</span><span class="tag">Inventory Monitoring</span><span class="tag">Payment and Return Administration</span><span class="tag">Sales Reporting</span><span class="tag">Marketplace Account and Digital Campaign Performance Monitoring</span></div></div>
     <div class="skill"><h3 data-i18n="sk3">Spreadsheet & Software</h3><div class="tags">
-      <span class="tag">Power BI</span><span class="tag mono">DAX</span><span class="tag">Microsoft Excel</span><span class="tag mono">SQL</span><span class="tag mono">Python</span><span class="tag mono">R</span><span class="tag">Looker Studio</span><span class="tag">Google Sheets</span><span class="tag">KNIME</span><span class="tag">Jupyter Notebook</span></div></div>
+      <span class="tag">Power BI</span><span class="tag mono">DAX</span><span class="tag">Microsoft Excel</span><span class="tag">Power Query</span><span class="tag mono">SQL</span><span class="tag mono">Python</span><span class="tag mono">R</span><span class="tag">Looker Studio</span><span class="tag">Google Sheets</span><span class="tag">KNIME</span><span class="tag">Jupyter Notebook</span></div></div>
     <div class="skill"><h3 data-i18n="sk4">Spreadsheet Functions</h3><div class="tags">
       <span class="tag mono">SUMIFS</span><span class="tag mono">SUMIF</span><span class="tag mono">COUNTIF</span><span class="tag mono">VLOOKUP</span><span class="tag mono">XLOOKUP</span><span class="tag mono">IF</span><span class="tag">Pivot Tables</span></div></div>
     <div class="skill"><h3 data-i18n="sk5">Professional Skills</h3><div class="tags">
@@ -299,7 +299,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 
   <article class="card proj reveal" id="proj-powerbi" data-docs="dashboard-inflasi" data-max="3" data-label-key="dash_docs" data-label-text="Dashboard Preview">
-    <div class="proj-type" data-i18n="pb_type">Dashboard · Completed</div>
+    <div class="proj-type" data-i18n="pb_type">Dashboard · Power BI</div>
     <h3 data-i18n="pb_h">Indonesia Inflation Monitoring & Analysis Dashboard</h3>
     <dl>
       <div><dt data-i18n="d_q">Question</dt><dd data-i18n="pb_q">How have Indonesia’s inflation trends evolved over time? Which inflation components contribute to price movements, and how do changes in the BI Rate relate to inflation trends?</dd></div>
@@ -321,6 +321,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <a href="dokumentasi/dashboard-inflasi.pbix" download class="mini" data-i18n="pb_pbix">Power BI File (.pbix)</a>
       </div>
       <p style="margin-top:12px;font-size:12px;color:var(--muted)" data-i18n="pb_note">The interactive report can be explored using Power BI Desktop.</p>
+    </div>
+  </article>
+
+  <article class="card proj reveal" id="proj-retail" data-docs="retail-excel" data-max="3" data-label-key="dash_docs" data-label-text="Dashboard Preview">
+    <div class="proj-type" data-i18n="rt_type">Dashboard · Microsoft Excel</div>
+    <h3 data-i18n="rt_h">Retail Business Performance & Inventory Optimization Analysis Using Microsoft Excel</h3>
+    <dl>
+      <div><dt data-i18n="d_q">Question</dt><dd data-i18n="rt_q">How do sales and profit vary across product categories, stores, and months? Which products contribute the most, and what does the inventory look like by category and stock status?</dd></div>
+      <div><dt data-i18n="d_m">Method</dt><dd>
+        <span data-i18n="rt_m">Analyzed sales and inventory data in Microsoft Excel. I cleaned and prepared the data with Power Query, analyzed it with PivotTables and formulas, and built an interactive dashboard to summarize business performance.</span>
+        <span data-i18n="pb_m2" style="display:block;margin-top:8px">The dashboard covers:</span>
+        <ul>
+          <li data-i18n="rt_l1">Sales Performance: Tracks total revenue, gross profit, and sales volume by product category and store.</li>
+          <li data-i18n="rt_l2">Monthly Sales Trend: Shows how revenue and gross profit change from month to month.</li>
+          <li data-i18n="rt_l3">Product Performance: Identifies the products with the highest revenue contribution.</li>
+          <li data-i18n="rt_l4">Inventory Analysis: Looks at inventory quantity and value by product category, and how products are distributed across stock status.</li>
+        </ul>
+      </dd></div>
+    </dl>
+    <div class="tags"><span class="tag">Microsoft Excel</span><span class="tag">Power Query</span><span class="tag">PivotTable</span><span class="tag">Excel Formulas</span></div>
+    <!-- gambar: dokumentasi/retail-excel1.png, 2.png, 3.png (otomatis muncul di sini) -->
+    <div class="proj-files">
+      <div class="mini-links">
+        <a href="dokumentasi/retail-excel.xlsx" target="_blank" class="mini" data-i18n="rt_pdf">Project Report (Excel)</a>
+      </div>
     </div>
   </article>
 
@@ -593,7 +618,7 @@ const T = { id: {
   p2_q:"Bagaimana menentukan harga opsi put dan call saham BCA, dan apa artinya bagi risiko?",
   p2_m:"Menerapkan model Black-Scholes pada data saham BCA dengan perspektif keuangan dan manajemen risiko.",
   p2_t:"Penentuan Harga Opsi",read_paper:"Baca Paper →",
-  pb_type:"Dashboard · Selesai",pb_h:"Dashboard Pemantauan & Analisis Inflasi Indonesia",
+  pb_type:"Dashboard · Power BI",pb_h:"Dashboard Pemantauan & Analisis Inflasi Indonesia",
   pb_q:"Bagaimana tren inflasi Indonesia berkembang dari waktu ke waktu? Komponen inflasi mana yang ikut mendorong pergerakan harga, dan bagaimana perubahan BI Rate berkaitan dengan tren inflasi?",
   pb_m1:"Membangun dashboard interaktif tiga halaman dari data bulanan inflasi Indonesia dan BI Rate. Prosesnya meliputi persiapan data, pembuatan tabel tanggal, pemodelan data, penulisan measure DAX, dan visualisasi deret waktu.",
   pb_m2:"Isi dashboard:",
@@ -603,6 +628,15 @@ const T = { id: {
   dash_docs:"Pratinjau Dashboard",thesis_docs:"Visual Skripsi",
   pb_pdf:"Laporan Dashboard (PDF)",pb_pbix:"File Power BI (.pbix)",
   pb_note:"Laporan interaktif bisa dijelajahi dengan Power BI Desktop.",
+  rt_type:"Dashboard · Microsoft Excel",
+  rt_h:"Analisis Kinerja Bisnis Ritel & Optimalisasi Persediaan Menggunakan Microsoft Excel",
+  rt_q:"Bagaimana performa penjualan dan keuntungan berdasarkan kategori produk, toko, dan periode penjualan? Produk apa yang memberi kontribusi terbesar, dan bagaimana kondisi persediaan berdasarkan kategori serta status stok?",
+  rt_m:"Menganalisis data penjualan dan persediaan di Microsoft Excel. Data dibersihkan dan disiapkan dengan Power Query, dianalisis dengan PivotTable dan formula Excel, lalu dirangkum dalam dashboard interaktif untuk melihat performa bisnis.",
+  rt_l1:"Sales Performance: memantau total revenue, gross profit, dan jumlah penjualan per kategori produk dan toko.",
+  rt_l2:"Monthly Sales Trend: melihat perubahan revenue dan gross profit dari bulan ke bulan.",
+  rt_l3:"Product Performance: mengidentifikasi produk dengan kontribusi revenue tertinggi.",
+  rt_l4:"Inventory Analysis: menganalisis jumlah dan nilai persediaan per kategori produk, serta sebaran produk berdasarkan status stok.",
+  rt_pdf:"Laporan Proyek (Excel)",
   exp_pill:"Pengalaman",c_all:"Semua",c_work:"Kerja",c_intern:"Magang",c_org:"Organisasi",
   t1_t:"Tutor Matematika",t1_d:"Feb 2026 — Sekarang",
   t1_p:"Mengelola sesi belajar privat dan kelompok untuk 70+ siswa dan memantau perkembangan dari hasil latihan dan asesmen. Menyusun laporan perkembangan berkala dan mengomunikasikan hasilnya kepada orang tua dan lembaga.",
